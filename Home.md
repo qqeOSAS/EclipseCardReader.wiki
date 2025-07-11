@@ -1,8 +1,9 @@
 # File Preparations
 
-## Readable File Formats (No Preparation Needed)
+## Readable File Formats (No Preparation Needed) 👍
 
-The following file formats are ready to read without any additional preparation just upload it and use:
+The following file formats are ready to read without any additional preparation.  
+Just upload and use:
 
 - `.txt`
 - `.log`
@@ -23,21 +24,49 @@ The following file formats are ready to read without any additional preparation 
 - `.py`
 - `.cpp`
 
-## File Formats That Require Preparation
+---
 
-The following file formats are readeble but require some preparations for easy use:
+## File Formats That Require Preparation ⚠️
+
+These formats are readable, but require some preparation for easy use:
+
 - `.bin`
 - `.XBM`
 
-This formats require additional steps and tools before they can be read correctly by EclipseCardReader. Please check the documentation for specific format below.
+> These formats require additional steps and tools before they can be read correctly by EclipseCardReader.  
+> Please check the instructions below for each format.
+
+---
 
 ### Bin File Preparations
 
-EclipseCardReader can read and display images in special prepared `.bin` format.The steps below shows how to conwert `JPEG` `Png` or any modern image format to  special binary image.
+EclipseCardReader can read and display images in a specially prepared `.bin` format.  
+To convert a JPEG, PNG, or any modern image format to a supported binary image:
 
 #### Instructions
 
+1. **Choose your source image:**  
+   Supported formats: JPEG, PNG, BMP, etc.
+
+2. **Use the recommended conversion tool:**  
+   - Refer to the [Converter Tool Wiki](link-to-tool) for details.
+   - Make sure to select output as "EclipseCardReader bin format".
+
+3. **Upload the `.bin` file:**  
+   Once converted, simply upload the `.bin` file to EclipseCardReader and use as needed.
+
+---
 
 ### XNB and XBM File Handling
 
-A submenu will be added for working with XNB and XBM files. These formats may require conversion or extraction tools before they can be properly read. Please consult the EclipseCardReader documentation or dedicated wiki pages for details on preparing these files.
+A dedicated submenu will be added for working with XNB and XBM files.
+
+- These formats may require conversion or extraction before they can be properly read.
+- Please consult the EclipseCardReader documentation or the dedicated wiki pages for details on preparing these files.
+- For step-by-step guidance, see:
+  - [XNB Preparation Guide](link-to-xnb-guide)
+  - [XBM Preparation Guide](link-to-xbm-guide)
+
+---
+
+> For more details and format-specific instructions, visit the [EclipseCardReader Wiki Home](link-to-wiki-home).
