@@ -27,4 +27,6 @@ The following file formats are ready to read without any additional preparation:
 
 ### File Formats That Require Preparation
 
-Some file formats may require additional steps or tools before they can be read correctly by EclipseCardReader. Please refer to the documentation for specific instructions on how to prepare these files before use.
+Some file formats require additional steps or tools before they can be read correctly by EclipseCardReader. Please refer to the documentation for specific instructions on how to prepare these files before use.
+
+## Bin File preparations
