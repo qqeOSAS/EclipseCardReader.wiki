@@ -33,7 +33,10 @@ This formats require additional steps and tools before they can be read correctl
 
 ### Bin File Preparations
 
-For binary files such as `.bin`, special preparation may be required. Ensure that the files are not encrypted or compressed and that the necessary decoding tools or plugins are available for EclipseCardReader.
+EclipseCardReader can read and display images in special prepared `.bin` format.The steps below shows how to conwert `JPEG` `Png` or any modern image format to  special binary image.
+
+#### Instructions
+
 
 ### XNB and XBM File Handling
 
