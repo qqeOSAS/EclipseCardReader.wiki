@@ -1,8 +1,7 @@
-# Welcome to the EclipseCardReader Wiki!
 
-## 1. File Preparations
+# File Preparations
 
-### Readable File Formats (No Preparation Needed) 👍
+## Readable File Formats (No Preparation Needed) 👍
 
 The following file formats are ready to read without any additional preparation:
 
@@ -25,8 +24,9 @@ The following file formats are ready to read without any additional preparation:
 - `.py`
 - `.cpp`
 
-### File Formats That Require Preparation
+## File Formats That Require Preparation
 
 Some file formats require additional steps or tools before they can be read correctly by EclipseCardReader. Please refer to the documentation for specific instructions on how to prepare these files before use.
 
-## Bin File preparations
+ Bin File preparations
+XNB
