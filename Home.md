@@ -25,7 +25,11 @@ The following file formats are ready to read without any additional preparation 
 
 ## File Formats That Require Preparation
 
-Some file formats require additional steps or tools before they can be read correctly by EclipseCardReader. Please refer to the documentation for specific instructions on how to prepare these files before use.
+The following file formats are readeble but require some preparations for easy use:
+- `.bin`
+- `.XBM`
+
+This formats require additional steps and tools before they can be read correctly by EclipseCardReader. Please check the documentation for specific format below.
 
 ### Bin File Preparations
 
