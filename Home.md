@@ -66,6 +66,10 @@ To convert a JPEG, PNG, or any modern image format to a supported binary image:
 > Especially pay your attention to `Dithering` and `Brightness` settings to bring the image to a perfect appearance.
 
 ---
+Take a look at the examples below to see how different dithering types affect image rendering.
+
+<img width="250" height="329" alt="sdwqwwewqeqweqweqwe" src="https://github.com/user-attachments/assets/af8b5c76-d365-4ecf-85ba-039aef7dd819" />
+
 
 
 
