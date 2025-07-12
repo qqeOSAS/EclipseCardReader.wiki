@@ -93,16 +93,23 @@ Take a look at the examples below to see how different dithering types affect im
 
 
 
-### XNB and XBM File Handling
+### XBM File Handling
 
-A dedicated submenu will be added for working with XNB and XBM files.
+EclipseCardReader also supports the `XBM` (X BitMap) image format.
+You can convert your image to `XBM` by following the steps below:
 
-- These formats may require conversion or extraction before they can be properly read.
-- Please consult the EclipseCardReader documentation or the dedicated wiki pages for details on preparing these files.
-- For step-by-step guidance, see:
-  - [XNB Preparation Guide](link-to-xnb-guide)
-  - [XBM Preparation Guide](link-to-xbm-guide)
+1. **Open the XBM Preraration tool**
+    - Refer to the [XBM util](https://www.online-utility.org/image/convert/to/XBM).
+2 **Choose your image**
+<img width="739" height="329" alt="image" src="https://github.com/user-attachments/assets/a37aca74-2338-433b-8a74-47977e09df6b" />
+
+> Please ensure your image resolution is `128x64` pixels or smaller.
 
 ---
+3. **Convert and Downdload `XBM` file**
 
-> For more details and format-specific instructions, visit the [EclipseCardReader Wiki Home](link-to-wiki-home).
+4. **Upload your image to EclipseCardReader**
+   Your file is now ready to use — simply upload it to the device using one of the following methods:
+
+   -  Upload directly to sd card
+   -  Upload by WiFi
