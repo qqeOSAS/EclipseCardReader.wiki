@@ -43,8 +43,6 @@ These formats are readable, but require some preparation for easy use:
 EclipseCardReader can read and display images in a specially prepared `.bin` format.  
 To convert a JPEG, PNG, or any modern image format to a supported binary image:
 
-#### Instructions
-
 
 1. **Open the Image Preraration tool:**  
    - Refer to the [Image2cpp](https://javl.github.io/image2cpp/).
