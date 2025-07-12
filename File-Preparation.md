@@ -98,9 +98,11 @@ Take a look at the examples below to see how different dithering types affect im
 EclipseCardReader also supports the `XBM` (X BitMap) image format.
 You can convert your image to `XBM` by following the steps below:
 
-1. **Open the XBM Preraration tool**
+1. **Open the XBM Preparation tool**
     - Refer to the [XBM util](https://www.online-utility.org/image/convert/to/XBM).
+
 2 **Choose your image**
+
 <img width="739" height="329" alt="image" src="https://github.com/user-attachments/assets/a37aca74-2338-433b-8a74-47977e09df6b" />
 
 > Please ensure your image resolution is `128x64` pixels or smaller.
