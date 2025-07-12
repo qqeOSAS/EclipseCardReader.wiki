@@ -50,7 +50,7 @@ To convert a JPEG, PNG, or any modern image format to a supported binary image:
    - Refer to the [Image2cpp](https://javl.github.io/image2cpp/).
 
 2. **Choose your source image:**
-<img width="800" height="500" alt="Screenshot 2025-07-11 211358" src="https://github.com/user-attachments/assets/7ce38bd9-d68f-4866-ae02-с    91b105c053b3" />
+<img width="1255" height="878" alt="Screenshot 2025-07-11 211358" src="https://github.com/user-attachments/assets/7ce38bd9-d68f-4866-ae02-с    91b105c053b3" />
 
 
    Supported formats: JPEG, PNG, BMP, etc.
