@@ -79,13 +79,19 @@ Take a look at the examples below to see how different dithering types affect im
 > Make sure that you activate `Swap Bits in byte` and set draw mode to ` Horizontal- 1 bit per pixel`. Beacause EclipseCardReader working with `u8g2` graphic library.
 
 ---
-5. **Downdload your bin image **
+
+5. **Downdload your bin image**
 
 <img width="778" height="164" alt="Screenshot 2025-07-11 225430" src="https://github.com/user-attachments/assets/b206fe82-1363-42a7-a84c-e7a91ef73d3e" />
 
 > Click at `Downdload as binary file (.bin)` and save it to your PC.
 
 ---
+6. **Upload your image to EclipseCardReader**
+   Your file is ready tp use just upload it.
+   -  Upload directly to sd card
+   -  Upload by WiFi
+
 
 
 ### XNB and XBM File Handling
