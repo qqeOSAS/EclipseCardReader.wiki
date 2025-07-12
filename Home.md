@@ -76,7 +76,7 @@ Take a look at the examples below to see how different dithering types affect im
 <img width="1036" height="403" alt="Screenshot 2025-07-11 224157" src="https://github.com/user-attachments/assets/73e80694-e5cc-4cd6-92cd-84499ea3b0b8" />
 
 
-< Make sure that you activate `Swap Bits in byte` and set draw mode to ` Horizontal- 1 bit per pixel`.Beacause EclipseCardReader working with `u8g2` graphic library
+> Make sure that you activate `Swap Bits in byte` and set draw mode to ` Horizontal- 1 bit per pixel`. Beacause EclipseCardReader working with `u8g2` graphic library.
 
 ---
 
