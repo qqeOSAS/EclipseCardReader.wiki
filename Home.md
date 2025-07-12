@@ -60,7 +60,7 @@ To convert a JPEG, PNG, or any modern image format to a supported binary image:
 
 3. **Make image Settings**
 
-  You can see some settings for output image
+  You can see some settings for rendering image
 <img width="936" height="428" alt="івівіфвфівфівфів" src="https://github.com/user-attachments/assets/2eaf2021-2fad-47fc-bdb4-2756cda58df4" />
 
 > Especially pay your attention to `Dithering` and `Brightness` settings to bring the image to a perfect appearance.
@@ -71,7 +71,13 @@ Take a look at the examples below to see how different dithering types affect im
 <img width="250" height="329" alt="sdwqwwewqeqweqweqwe" src="https://github.com/user-attachments/assets/af8b5c76-d365-4ecf-85ba-039aef7dd819" />
 
 
+3. **Output image Settings**
 
+<img width="1036" height="403" alt="Screenshot 2025-07-11 224157" src="https://github.com/user-attachments/assets/73e80694-e5cc-4cd6-92cd-84499ea3b0b8" />
+
+< Make sure that you activate `Swap Bits in byte` and set draw mode to ` Horizontal- 1 bit per pixel`
+
+---
 
 
 
