@@ -47,16 +47,20 @@ To convert a JPEG, PNG, or any modern image format to a supported binary image:
 
 
 1. **Open the Image Preraration tool:**  
-   - Refer to the [Tools Wiki](https://javl.github.io/image2cpp/).
-   - Make sure to select output as "EclipseCardReader bin format".
+   - Refer to the [Image2cpp](https://javl.github.io/image2cpp/).
 
-2. **Choose your source image:**  
+2. **Choose your source image:**
+<img src="https://github.com/user-attachments/assets/7ce38bd9-d68f-4866-ae02-с91b105c053b3" width="500" height="350" alt="Screenshot 2025-07-11 211358">
+
+
    Supported formats: JPEG, PNG, BMP, etc.
    
 3. **Upload the `.bin` file:**  
    Once converted, simply upload the `.bin` file to EclipseCardReader and use as needed.
 
 ---
+
+
 
 ### XNB and XBM File Handling
 
