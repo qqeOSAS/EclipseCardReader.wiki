@@ -52,10 +52,8 @@ To convert a JPEG, PNG, or any modern image format to a supported binary image:
 2. **Choose your source image:**
 
 <img width="1255" height="878" alt="Screenshot 2025-07-11 211358" src="https://github.com/user-attachments/assets/3ab66b20-a832-4e73-9afa-efca04524b51" />
+> ⚠️ Only 128x64 pixel images are supported.Other resolutions are not compatible.
 
-
-
-   Supported formats: JPEG, PNG, BMP, etc.
    
 3. **Upload the `.bin` file:**  
    Once converted, simply upload the `.bin` file to EclipseCardReader and use as needed.
