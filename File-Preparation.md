@@ -86,7 +86,8 @@ Take a look at the examples below to see how different dithering types affect im
 
 ---
 6. **Upload your image to EclipseCardReader**
-   Your file is ready tp use just upload it.
+   Your file is now ready to use — simply upload it to the device using one of the following methods:
+
    -  Upload directly to sd card
    -  Upload by WiFi
 
