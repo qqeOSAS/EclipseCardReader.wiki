@@ -51,7 +51,8 @@ To convert a JPEG, PNG, or any modern image format to a supported binary image:
 
 2. **Choose your source image:**
 
-<img width="467" height="624" alt="Screenshot 2025-07-05 100522sdsdsdsds" src="https://github.com/user-attachments/assets/11b1f6a6-7388-4feb-9817-13a3fe083695" />
+<img width="1255" height="878" alt="Screenshot 2025-07-11 211358" src="https://github.com/user-attachments/assets/3ab66b20-a832-4e73-9afa-efca04524b51" />
+
 
 
    Supported formats: JPEG, PNG, BMP, etc.
