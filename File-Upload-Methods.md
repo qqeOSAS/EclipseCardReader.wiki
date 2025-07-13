@@ -10,6 +10,14 @@ This project supports **three ways to upload files to an SD card**:
      - **Access Point (AP) Mode:** The device creates its own WiFi network. Connect to this network from your computer or mobile device to upload files.
      - **Server Mode:** The device connects to your existing WiFi network and acts as a server. You can access it using its IP address to upload files.
 
+##Upload via (AP) Mode
+
+In **Access Point (AP) mode**, EclipseCardReader creates its own Wi-Fi hotspot.  
+You can connect to this hotspot from your computer or smartphone to access the built-in web interface and upload files directly to the SD card.
+
+
+
+
 ## My Opinion
 
 These three methods cover the most common scenarios for SD card file management.  
