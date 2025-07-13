@@ -1,4 +1,3 @@
-# File Preparations
 
 ## Readable File Formats (No Preparation Needed) 👍
 
