@@ -20,6 +20,7 @@ You can connect to this hotspot from your computer or smartphone to access the b
 ![0-02-01-1b09a3c23db2a589a4a938bae9ee9d45da3050eabc565540facbbd2553d8f2c9_ba7ec1eef2ce2b8b](https://github.com/user-attachments/assets/4d4b76bf-cca3-4939-8034-c22d95d56273)
 
 2. **Select `File Upload` option**
+
 Inside `WiFi Options`menu select `File Upload` option
 
 ![0-02-01-ef1f6ffeb6d39371c7959f4ccfddb036e2ecd3103e333f8f3fa9eee1bc0a7723_4533f5b79aa6047d](https://github.com/user-attachments/assets/2cf63742-3c35-4178-b318-5847adeedb2a)
