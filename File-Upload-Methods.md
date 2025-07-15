@@ -50,3 +50,9 @@ Inside `WiFi Files Upload`, select the `AP Upload` option.
 You will see a screen with the `SSID` and `Password` for the access point.
 
 ![SSID and Password](https://github.com/user-attachments/assets/e211652c-5f10-4667-8a2c-1151c3407ed1)
+
+In aviable Networks with default `Eclipse SSID` you will see something this
+
+![0-02-01-bc27f31bd16e64b6cd948a777de46362dc44ccb306d4c74d1d0468343b9d6b97_2a0aa08fc3e51dd2](https://github.com/user-attachments/assets/9d28981f-0333-4af1-9973-9e827ab70587)
+
+
