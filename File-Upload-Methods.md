@@ -64,12 +64,20 @@ Once connected, you will be automatically redirected to the file upload page.
 
 
 ![0-02-01-36137efbdb7a65d5535b4a3f4cb71b089c6ed5f5c9e318fe5a80bf7f8de3c41b_f40d98f26aea4e2](https://github.com/user-attachments/assets/c89b8e4d-1755-4cd5-a3f2-b7952af06398)
----
-
 
 > If you dont see `Manage Router Button` try to turn of Mobile Data or forget Network and try again
 
 ---
+
+### 5. **Send files by upload page`**
+
+After redirecting you will see this.
+There simply drag file to upload
+
+<img width="600" height="504" alt="Screenshot 2025-07-15 152804" src="https://github.com/user-attachments/assets/70134c39-45c4-480b-a106-c4eb8744dbba" />
+
+
+
 
 
 
