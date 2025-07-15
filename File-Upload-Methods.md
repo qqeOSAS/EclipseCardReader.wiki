@@ -20,7 +20,7 @@ There are two options for uploading files wirelessly:
 
 ---
 
-## 3. **Upload via (AP) Mode**
+## **Upload via (AP) Mode**
 
 In **Access Point (AP) mode**, EclipseCardReader creates its own Wi-Fi hotspot.  
 You can connect to this hotspot from your computer or smartphone to access the built-in web interface and upload files directly to the SD card.
