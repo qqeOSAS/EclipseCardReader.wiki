@@ -31,6 +31,12 @@ Inside `WiFi FIles Upload` select `AP Upload` option
 
 <img width="600" height="300" alt="AP upload" src="https://github.com/user-attachments/assets/9c4d1f3e-7eb2-4f7c-ac56-37fb11cba64c" />
 
+4. **Connect to `EclipseCardReader AP`
+
+You will see a screen with `SSID` and `Pasword` for it
+![0-02-01-ab3bdff22769e87ee5227700936bfb47abb1ab8bcc84ed7d3fcee59883e7851d_abd7d1749a832bae](https://github.com/user-attachments/assets/e211652c-5f10-4667-8a2c-1151c3407ed1)
+
+
 
 
 ## My Opinion
