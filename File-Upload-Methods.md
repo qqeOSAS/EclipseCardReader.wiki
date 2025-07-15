@@ -50,7 +50,7 @@ Inside `WiFi Files Upload`, select the `AP Upload` option.
 
 ![SSID and Password](https://github.com/user-attachments/assets/e211652c-5f10-4667-8a2c-1151c3407ed1)
 
-In aviable Networks with default `Eclipse SSID` you will see something this
+In aviable Networks with default `Eclipse SSID` you will see something like this
 
 ![0-02-01-bc27f31bd16e64b6cd948a777de46362dc44ccb306d4c74d1d0468343b9d6b97_2a0aa08fc3e51dd2](https://github.com/user-attachments/assets/9d28981f-0333-4af1-9973-9e827ab70587)
 
@@ -61,6 +61,8 @@ Once connected, you will be automatically redirected to the file upload page.
 
 > If the redirection does not happen, open your network details and select Manage Router.
 > This will manually redirect you to the upload interface.
+
+---
 
 ![0-02-01-36137efbdb7a65d5535b4a3f4cb71b089c6ed5f5c9e318fe5a80bf7f8de3c41b_f40d98f26aea4e2](https://github.com/user-attachments/assets/c89b8e4d-1755-4cd5-a3f2-b7952af06398)
 
