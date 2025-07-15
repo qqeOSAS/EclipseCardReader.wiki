@@ -26,7 +26,9 @@ Inside `WiFi Options`menu select `File Upload` option
 ![0-02-01-ef1f6ffeb6d39371c7959f4ccfddb036e2ecd3103e333f8f3fa9eee1bc0a7723_4533f5b79aa6047d](https://github.com/user-attachments/assets/2cf63742-3c35-4178-b318-5847adeedb2a)
 
 3. **Select `AP Upload` option**
+
 Inside `WiFi FIles Upload` select `AP Upload` option
+
 <img width="600" height="300" alt="AP upload" src="https://github.com/user-attachments/assets/9c4d1f3e-7eb2-4f7c-ac56-37fb11cba64c" />
 
 
