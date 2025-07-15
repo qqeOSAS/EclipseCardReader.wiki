@@ -59,8 +59,8 @@ Connect to this network using `SSID` and `Pawsord` showing on the screen
 
 Once connected, you will be automatically redirected to the file upload page.
 
-If the redirection does not happen, open your network details and select Manage Router.
-This will manually redirect you to the upload interface.
+> If the redirection does not happen, open your network details and select Manage Router.
+> This will manually redirect you to the upload interface.
 
 ![0-02-01-36137efbdb7a65d5535b4a3f4cb71b089c6ed5f5c9e318fe5a80bf7f8de3c41b_f40d98f26aea4e2](https://github.com/user-attachments/assets/c89b8e4d-1755-4cd5-a3f2-b7952af06398)
 
