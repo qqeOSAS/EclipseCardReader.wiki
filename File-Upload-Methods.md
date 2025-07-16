@@ -76,6 +76,8 @@ There simply drag file to upload
 
 <img width="600" height="504" alt="Screenshot 2025-07-15 152804" src="https://github.com/user-attachments/assets/70134c39-45c4-480b-a106-c4eb8744dbba" />
 
+---
+
 ![File iploading in progress](https://github.com/user-attachments/assets/034b4607-059a-4977-b4d0-7d1bade7d092)
 
 > Do not turn off the device until you see a completion message both on the device and in your browser.
