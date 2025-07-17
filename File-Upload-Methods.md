@@ -84,9 +84,14 @@ There simply drag file to upload
 
 <img width="407" height="148" alt="Screenshot 2025-07-15 202700" src="https://github.com/user-attachments/assets/a2e430e0-5a33-49a2-b5d8-e3e67dff8ffb" />
 
+![0-02-01-165a6731380c22feb8a834d76d39039565bf1c665e73c69e2ff760ddee88537a_3061ef50d4ec4453](https://github.com/user-attachments/assets/43bb5373-fdc7-4cc7-a7fb-f9e72f800f60)
+
+> Make sure your file is not named using Cyrillic characters.If it is, you will see an error message.
+
+![0-02-01-ed03203a357e13c30142a8bed25d2483c9a0cc9ea99e8d533dd0711eb512f80b_78de06b11a3b5082](https://github.com/user-attachments/assets/6486dfe2-7134-4dcb-a960-5450281e2f41)
+
 ---
 
-![0-02-01-165a6731380c22feb8a834d76d39039565bf1c665e73c69e2ff760ddee88537a_3061ef50d4ec4453](https://github.com/user-attachments/assets/43bb5373-fdc7-4cc7-a7fb-f9e72f800f60)
 
 
 
