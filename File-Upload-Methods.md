@@ -1,4 +1,4 @@
-# 📤 Supported Ways to Upload Files to SD Card
+#Supported Ways to Upload Files to SD Card
 
 This project supports **three methods** to upload files to an SD card:
 
@@ -23,9 +23,9 @@ There are two options for uploading files wirelessly:
 
 ## ⚠️ Important Warnings to Prevent Errors
 
-> ✅ **Insert an SD card** before uploading files using any method.  
-> 🔤 **File names must be under 30 characters.**  
-> 🚫 **Do not use Cyrillic characters** in file names. If used, you will see an error message.
+>  **Insert an SD card** before uploading files using any method.  
+>  **File names must be under 30 characters.**  
+>  **Do not use Cyrillic characters** in file names. If used, you will see an error message.
 
 ---
 
@@ -65,7 +65,7 @@ Use the SSID and password displayed on your device.
 
 ![Manage Router](https://github.com/user-attachments/assets/c89b8e4d-1755-4cd5-a3f2-b7952af06398)
 
-> 🔧 If `Manage Router` is not visible, disable mobile data or forget and reconnect to the network.
+>  If `Manage Router` is not visible, disable mobile data or forget and reconnect to the network.
 
 ---
 
@@ -97,7 +97,7 @@ If something goes wrong:
 
 ---
 
-## 🌐 Upload via Server Mode
+##  Upload via Server Mode
 
 In this mode, the device joins your local Wi-Fi and displays an IP address for browser upload.
 
