@@ -20,8 +20,11 @@ There are two options for uploading files wirelessly:
 
 ---
 > Notice You must insert SD card to upload files in any aviable way.!!!
+
 > Make sure that your file names not longer than 30 symbols!!!
+
 > Make sure your file is not named using Cyrillic characters.If it is, you will see an error message!!!
+
 
 ---
 
