@@ -144,5 +144,11 @@ You will see this page. Drag and drop your file:
 
 ---
 
+## Where can I find Uploaded Files?
+
+You can find it by path `/Uploads`
+
+![0-02-01-988d153b3c85f665c591a924c872b4cca4c9ba39d4aeb42bd18a046267cfb072_bf2ddabc09ea7f22](https://github.com/user-attachments/assets/9e967260-db04-4bce-81b9-84ded98a47ff)
+
 
 
