@@ -19,6 +19,8 @@ There are two options for uploading files wirelessly:
   The device connects to your existing WiFi network and acts as a server. You can access it using its IP address to upload files.
 
 ---
+## Warnings to prevent erors
+
 > Notice You must insert SD card to upload files in any aviable way.!!!
 
 > Make sure that your file names not longer than 30 symbols!!!
@@ -94,6 +96,7 @@ There simply drag file to upload
 
 ![0-02-01-165a6731380c22feb8a834d76d39039565bf1c665e73c69e2ff760ddee88537a_3061ef50d4ec4453](https://github.com/user-attachments/assets/43bb5373-fdc7-4cc7-a7fb-f9e72f800f60)
 
+You get this eror if something got wrong
 
 ![0-02-01-ed03203a357e13c30142a8bed25d2483c9a0cc9ea99e8d533dd0711eb512f80b_78de06b11a3b5082](https://github.com/user-attachments/assets/6486dfe2-7134-4dcb-a960-5450281e2f41)
 
@@ -143,6 +146,7 @@ There simply drag file to upload
 
 ![0-02-01-165a6731380c22feb8a834d76d39039565bf1c665e73c69e2ff760ddee88537a_3061ef50d4ec4453](https://github.com/user-attachments/assets/43bb5373-fdc7-4cc7-a7fb-f9e72f800f60)
 
+You get this eror if something got wrong
 
 ![0-02-01-ed03203a357e13c30142a8bed25d2483c9a0cc9ea99e8d533dd0711eb512f80b_78de06b11a3b5082](https://github.com/user-attachments/assets/6486dfe2-7134-4dcb-a960-5450281e2f41)
 
