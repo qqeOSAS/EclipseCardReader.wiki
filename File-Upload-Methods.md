@@ -116,6 +116,18 @@ Inside `WiFi Files Upload`, select the `WiFi Upload` option.
 
 ---
 
+### 4. **Open Upload page**
+You will see this on EclipseCardReader
+
+![0-02-01-8c74030246d698627de3195cca878693525f00d9005d866ee10f5c1a534514b4_4ed5585c51422617](https://github.com/user-attachments/assets/4d4a79d1-3016-4ae6-9a32-10f51259085c)
+
+---
+Open your browser and type `IP Server` displayed on EclipseCardReader
+
+<img width="519" height="59" alt="Screenshot 2025-07-17 221822" src="https://github.com/user-attachments/assets/7bd2a76b-dfc5-4fd1-af5f-b078f3b677ef" />
+
+---
+
 
 
 
