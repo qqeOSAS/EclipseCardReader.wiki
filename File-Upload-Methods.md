@@ -1,4 +1,4 @@
-#Supported Ways to Upload Files to SD Card
+# Supported Ways to Upload Files to SD Card
 
 This project supports **three methods** to upload files to an SD card:
 
@@ -29,7 +29,7 @@ There are two options for uploading files wirelessly:
 
 ---
 
-## 📡 Upload via Access Point (AP) Mode
+##  Upload via Access Point (AP) Mode
 
 In **Access Point mode**, the EclipseCardReader creates its own Wi-Fi hotspot.
 
