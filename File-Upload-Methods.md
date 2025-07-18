@@ -19,7 +19,9 @@ There are two options for uploading files wirelessly:
   The device connects to your existing WiFi network and acts as a server. You can access it using its IP address to upload files.
 
 ---
-> Notice You must insert SD card to upload files in any aviable way
+> Notice You must insert SD card to upload files in any aviable way.!!!
+> Make sure that your file names not longer than 30 symbols!!!
+> Make sure your file is not named using Cyrillic characters.If it is, you will see an error message!!!
 
 ---
 
@@ -89,16 +91,13 @@ There simply drag file to upload
 
 ![0-02-01-165a6731380c22feb8a834d76d39039565bf1c665e73c69e2ff760ddee88537a_3061ef50d4ec4453](https://github.com/user-attachments/assets/43bb5373-fdc7-4cc7-a7fb-f9e72f800f60)
 
-> Make sure your file is not named using Cyrillic characters.If it is, you will see an error message.
 
 ![0-02-01-ed03203a357e13c30142a8bed25d2483c9a0cc9ea99e8d533dd0711eb512f80b_78de06b11a3b5082](https://github.com/user-attachments/assets/6486dfe2-7134-4dcb-a960-5450281e2f41)
 
 ---
 ## **Upload via Server Mode**
+
 In **Upload via Server Mode**, EclipseCardReader connects to an existing WiFi and creates a local server for file uploading.
- 
-
-
  
 
 ### 1. **Select `File Upload` option**
@@ -127,6 +126,25 @@ Open your browser and type `IP Server` displayed on EclipseCardReader
 <img width="519" height="59" alt="Screenshot 2025-07-17 221822" src="https://github.com/user-attachments/assets/7bd2a76b-dfc5-4fd1-af5f-b078f3b677ef" />
 
 ---
+
+### 5. **Send files by upload page`**
+
+After redirecting you will see this.
+There simply drag file to upload
+
+<img width="600" height="504" alt="Screenshot 2025-07-15 152804" src="https://github.com/user-attachments/assets/70134c39-45c4-480b-a106-c4eb8744dbba" />
+
+> Do not turn off the device until you see a completion message both on the device and in your browser.
+
+<img width="407" height="148" alt="Screenshot 2025-07-15 202700" src="https://github.com/user-attachments/assets/a2e430e0-5a33-49a2-b5d8-e3e67dff8ffb" />
+
+![0-02-01-165a6731380c22feb8a834d76d39039565bf1c665e73c69e2ff760ddee88537a_3061ef50d4ec4453](https://github.com/user-attachments/assets/43bb5373-fdc7-4cc7-a7fb-f9e72f800f60)
+
+
+![0-02-01-ed03203a357e13c30142a8bed25d2483c9a0cc9ea99e8d533dd0711eb512f80b_78de06b11a3b5082](https://github.com/user-attachments/assets/6486dfe2-7134-4dcb-a960-5450281e2f41)
+
+---
+
 
 
 
