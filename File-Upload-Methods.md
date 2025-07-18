@@ -19,6 +19,9 @@ There are two options for uploading files wirelessly:
   The device connects to your existing WiFi network and acts as a server. You can access it using its IP address to upload files.
 
 ---
+> Notice You must insert SD card to upload files in any aviable way
+
+---
 
 ## **Upload via (AP) Mode**
 
@@ -89,6 +92,27 @@ There simply drag file to upload
 > Make sure your file is not named using Cyrillic characters.If it is, you will see an error message.
 
 ![0-02-01-ed03203a357e13c30142a8bed25d2483c9a0cc9ea99e8d533dd0711eb512f80b_78de06b11a3b5082](https://github.com/user-attachments/assets/6486dfe2-7134-4dcb-a960-5450281e2f41)
+
+---
+## **Upload via Server Mode**
+In **Upload via Server Mode**, EclipseCardReader connects to an existing WiFi and creates a local server for file uploading.
+ 
+
+
+ 
+
+### 1. **Select `File Upload` option**
+Inside the `WiFi Options` menu, select the `File Upload` option.
+
+![File Upload Option](https://github.com/user-attachments/assets/2cf63742-3c35-4178-b318-5847adeedb2a)
+
+---
+
+### 3. **Select `WiFI Upload` option**
+Inside `WiFi Files Upload`, select the `WiFi Upload` option.
+
+<img width="600" height="300" alt="WiFi upload" src="https://github.com/user-attachments/assets/2fcaf3a2-959f-43d2-b762-faf153cee25e" />
+
 
 ---
 
